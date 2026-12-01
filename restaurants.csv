@@ -1,0 +1,81 @@
+Restaurant_ID,Restaurant_Name,City,Cuisine
+1,Spice Route - Delhi,Delhi,North Indian
+2,Urban Kitchen - Delhi,Delhi,Biryani
+3,Royal Tandoor - Delhi,Delhi,Italian
+4,Fresh Bowl - Delhi,Delhi,Chinese
+5,City Bistro - Delhi,Delhi,Chinese
+6,Taste Junction - Delhi,Delhi,Fast Food
+7,Food Avenue - Delhi,Delhi,North Indian
+8,Golden Spoon - Delhi,Delhi,Biryani
+9,Green Plate - Delhi,Delhi,South Indian
+10,Flavour House - Delhi,Delhi,North Indian
+11,Spice Route - Mumbai,Mumbai,Italian
+12,Urban Kitchen - Mumbai,Mumbai,Fast Food
+13,Royal Tandoor - Mumbai,Mumbai,Biryani
+14,Fresh Bowl - Mumbai,Mumbai,Biryani
+15,City Bistro - Mumbai,Mumbai,Biryani
+16,Taste Junction - Mumbai,Mumbai,Biryani
+17,Food Avenue - Mumbai,Mumbai,Italian
+18,Golden Spoon - Mumbai,Mumbai,North Indian
+19,Green Plate - Mumbai,Mumbai,Fast Food
+20,Flavour House - Mumbai,Mumbai,Chinese
+21,Spice Route - Bangalore,Bangalore,Italian
+22,Urban Kitchen - Bangalore,Bangalore,Chinese
+23,Royal Tandoor - Bangalore,Bangalore,South Indian
+24,Fresh Bowl - Bangalore,Bangalore,Fast Food
+25,City Bistro - Bangalore,Bangalore,Biryani
+26,Taste Junction - Bangalore,Bangalore,Italian
+27,Food Avenue - Bangalore,Bangalore,Chinese
+28,Golden Spoon - Bangalore,Bangalore,Biryani
+29,Green Plate - Bangalore,Bangalore,Italian
+30,Flavour House - Bangalore,Bangalore,Chinese
+31,Spice Route - Hyderabad,Hyderabad,Chinese
+32,Urban Kitchen - Hyderabad,Hyderabad,South Indian
+33,Royal Tandoor - Hyderabad,Hyderabad,North Indian
+34,Fresh Bowl - Hyderabad,Hyderabad,Italian
+35,City Bistro - Hyderabad,Hyderabad,Fast Food
+36,Taste Junction - Hyderabad,Hyderabad,North Indian
+37,Food Avenue - Hyderabad,Hyderabad,Fast Food
+38,Golden Spoon - Hyderabad,Hyderabad,Biryani
+39,Green Plate - Hyderabad,Hyderabad,South Indian
+40,Flavour House - Hyderabad,Hyderabad,Italian
+41,Spice Route - Chennai,Chennai,North Indian
+42,Urban Kitchen - Chennai,Chennai,Biryani
+43,Royal Tandoor - Chennai,Chennai,Biryani
+44,Fresh Bowl - Chennai,Chennai,Chinese
+45,City Bistro - Chennai,Chennai,North Indian
+46,Taste Junction - Chennai,Chennai,Fast Food
+47,Food Avenue - Chennai,Chennai,Chinese
+48,Golden Spoon - Chennai,Chennai,Fast Food
+49,Green Plate - Chennai,Chennai,Biryani
+50,Flavour House - Chennai,Chennai,Biryani
+51,Spice Route - Pune,Pune,Biryani
+52,Urban Kitchen - Pune,Pune,South Indian
+53,Royal Tandoor - Pune,Pune,Chinese
+54,Fresh Bowl - Pune,Pune,Chinese
+55,City Bistro - Pune,Pune,Chinese
+56,Taste Junction - Pune,Pune,North Indian
+57,Food Avenue - Pune,Pune,Italian
+58,Golden Spoon - Pune,Pune,North Indian
+59,Green Plate - Pune,Pune,Biryani
+60,Flavour House - Pune,Pune,Biryani
+61,Spice Route - Kolkata,Kolkata,Fast Food
+62,Urban Kitchen - Kolkata,Kolkata,Biryani
+63,Royal Tandoor - Kolkata,Kolkata,Chinese
+64,Fresh Bowl - Kolkata,Kolkata,Fast Food
+65,City Bistro - Kolkata,Kolkata,Chinese
+66,Taste Junction - Kolkata,Kolkata,South Indian
+67,Food Avenue - Kolkata,Kolkata,Fast Food
+68,Golden Spoon - Kolkata,Kolkata,Chinese
+69,Green Plate - Kolkata,Kolkata,North Indian
+70,Flavour House - Kolkata,Kolkata,Chinese
+71,Spice Route - Patna,Patna,Biryani
+72,Urban Kitchen - Patna,Patna,South Indian
+73,Royal Tandoor - Patna,Patna,Chinese
+74,Fresh Bowl - Patna,Patna,North Indian
+75,City Bistro - Patna,Patna,Biryani
+76,Taste Junction - Patna,Patna,Chinese
+77,Food Avenue - Patna,Patna,South Indian
+78,Golden Spoon - Patna,Patna,South Indian
+79,Green Plate - Patna,Patna,Italian
+80,Flavour House - Patna,Patna,Biryani
